@@ -1,0 +1,23 @@
+/* TODO: Add a CSS reset */
+/* Hint: * { margin: 0; padding: 0; box-sizing: border-box; } */
+
+/* TODO: Style the body with font-family, line-height, and color */
+
+/* TODO: Style the header — dark background, sticky positioning */
+
+/* TODO: Style the nav — use Flexbox with gap */
+
+/* TODO: Style the hero section — gradient background, centered text */
+
+/* TODO: Style the skills list — use Flexbox with flex-wrap */
+
+/* TODO: Style the projects grid — use CSS Grid with auto-fit and minmax */
+.projects-grid {
+  /* Hint: display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; */
+}
+
+/* TODO: Style individual project cards — border, padding, border-radius, hover effect */
+
+/* TODO: Add responsive breakpoints */
+/* Hint: @media (min-width: 768px) { ... } */
+/* Hint: @media (min-width: 1024px) { ... } */

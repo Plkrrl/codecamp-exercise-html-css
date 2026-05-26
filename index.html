@@ -3,31 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Card Layout Exercise</title>
+  <title>Card Layout Exercise | Phalakorn</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- TODO: Add a <header> with a <nav> containing links to each section -->
+  
+  <header>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
 
-  <!-- TODO: Add a hero <section> with your name and a tagline -->
+  <section id="hero">
+    <h1>Phalakorn Phaengsaen</h1>
+    <p>Aspiring Web Developer & AI System Practitioner</p>
+  </section>
 
   <main>
-    <!-- TODO: Add an "About" section with a paragraph about yourself -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a dedicated tech enthusiast passionate about front-end development and building efficient software solutions. Currently mastering modern web technologies and optimizing development environments to create high-performing, responsive user experiences.</p>
+    </section>
 
-    <!-- TODO: Add a "Skills" section with a list — style it with Flexbox -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Git & GitHub</li>
+        <li>Flexbox & Grid</li>
+        <li>PowerShell CLI</li>
+        <li>Tailwind CSS</li>
+      </ul>
+    </section>
 
-    <!-- TODO: Add a "Projects" section with at least 3 cards — style it with CSS Grid -->
     <section id="projects">
       <h2>Projects</h2>
       <div class="projects-grid">
-        <!-- TODO: Add project cards here. Each card should have:
-             - A title (<h3>)
-             - A short description (<p>)
-             - A link (<a>) -->
+        
+        <article class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>A sleek, responsive portfolio constructed with semantic HTML and modern CSS layouts to showcase coding skills and projects flawlessly.</p>
+          <a href="#hero" class="project-link">View Project</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Git & Version Control Mastery</h3>
+          <p>A hands-on repository establishing collaborative branch workflows, solving merge identity bugs, and mastering automated Pull Requests.</p>
+          <a href="https://github.com" target="_blank" class="project-link">View Repository</a>
+        </article>
+
+        <article class="project-card">
+          <h3>OpenCode AI Environment Setup</h3>
+          <p>Advanced system environment configuration on Windows 11 using custom blueprints to deploy deep-thinking local AI agents.</p>
+          <a href="#" class="project-link">Read Documentation</a>
+        </article>
+
       </div>
     </section>
   </main>
 
-  <!-- TODO: Add a <footer> with copyright information -->
+  <footer>
+    <p>&copy; 2026 Phalakorn Phaengsaen. All Rights Reserved.</p>
+  </footer>
 </body>
 </html>
